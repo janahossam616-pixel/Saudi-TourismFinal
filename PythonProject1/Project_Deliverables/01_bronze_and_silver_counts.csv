@@ -1,0 +1,13 @@
+﻿Layer_Schema,Table_Name,Total_Rows
+audit,load_log,14
+bronze,booking_hotel_reviews,2375
+bronze,google_tourism_reviews,3543
+bronze,hotel_listings,1442
+bronze,landmark_images,399
+bronze,lsahr_hotel_reviews,19676
+silver,booking_hotel_reviews,2372
+silver,google_tourism_reviews,3535
+silver,hotel_listings,974
+silver,landmark_images,399
+silver,lsahr_hotel_reviews,18194
+silver,reject_log,1273

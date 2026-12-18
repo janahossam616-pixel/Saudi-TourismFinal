@@ -1,0 +1,6 @@
+﻿Upstream_Raw_Source,Bronze_Table,Silver_Table,Gold_Semantic_Target,Transformation_Rules
+golden_data_set_processed_google_reviews-2.csv,bronze.google_tourism_reviews,silver.google_tourism_reviews,gold.fact_reviews / gold.dim_property,"Trim strings, standardize Saudi city names (AR->EN), deduplicate, reject missing city"
+lsahr_saudi_only.csv -> saudi_hotels_real_reviews.csv,bronze.lsahr_hotel_reviews,silver.lsahr_hotel_reviews,gold.fact_reviews / gold.dim_property,"Map Arabic city names in country col, filter out non-Saudi cities (Krakow/Sousse) to reject_log, parse dates & prices"
+archive/booking_saudi_arabia.csv,bronze.booking_hotel_reviews,silver.booking_hotel_reviews,gold.fact_reviews / gold.dim_property,"Validate score range [0-10], standardize city/country names, deduplicate"
+archive (6)/output.csv,bronze.hotel_listings,silver.hotel_listings,gold.fact_hotel_listings / gold.dim_property,"Clean SAR price strings to DECIMAL(12,2), parse ratings, deduplicate"
+gold.fact_reviews + gold.dim_*,gold.fact_reviews,semantic.vw_ai_nlp_dataset,ML Sentiment Model & Streamlit App,"Filter non-empty review texts (>3 chars), join city/property/source dimensions for NLP & BI"

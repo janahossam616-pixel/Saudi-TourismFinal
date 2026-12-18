@@ -1,0 +1,15 @@
+﻿load_id,batch_id,source_name,target_table,start_time,end_time,rows_loaded,status,message
+1,D5C63F68-02C5-4489-8242-40BA0F85E321,Google_Tourism_Reviews,bronze.google_tourism_reviews,2026-11-29 01:34:43.008051,2026-11-29 01:34:43.324715,3543,SUCCESS,Bronze raw load
+2,D5C63F68-02C5-4489-8242-40BA0F85E321,LSAHR_Hotel_Reviews,bronze.lsahr_hotel_reviews,2026-11-29 01:34:43.356694,2026-11-29 01:34:45.460756,19676,SUCCESS,Bronze raw load
+3,D5C63F68-02C5-4489-8242-40BA0F85E321,Booking_Hotel_Reviews,bronze.booking_hotel_reviews,2026-11-29 01:34:45.466765,2026-11-29 01:34:45.583735,2375,SUCCESS,Bronze raw load
+4,D5C63F68-02C5-4489-8242-40BA0F85E321,Hotel_Listings,bronze.hotel_listings,2026-11-29 01:34:45.596983,2026-11-29 01:34:45.842188,1442,SUCCESS,Bronze raw load
+5,8CF1B64C-DBE7-47B9-9305-EC569744A066,bronze.google_tourism_reviews,silver.google_tourism_reviews,2026-11-29 01:42:24.715408,2026-11-29 01:42:54.805411,3535,SUCCESS,Silver load
+6,8CF1B64C-DBE7-47B9-9305-EC569744A066,bronze.lsahr_hotel_reviews,silver.lsahr_hotel_reviews,2026-11-29 01:42:24.715408,2026-11-29 01:42:54.806593,0,SUCCESS,Silver load
+7,8CF1B64C-DBE7-47B9-9305-EC569744A066,bronze.booking_hotel_reviews,silver.booking_hotel_reviews,2026-11-29 01:42:24.715408,2026-11-29 01:42:54.807600,2372,SUCCESS,Silver load
+8,8CF1B64C-DBE7-47B9-9305-EC569744A066,bronze.hotel_listings,silver.hotel_listings,2026-11-29 01:42:24.715408,2026-11-29 01:42:54.807600,974,SUCCESS,Silver load
+9,CA8F3987-5004-4889-B1B3-27BF766BB4C2,bronze.google_tourism_reviews,silver.google_tourism_reviews,2026-11-29 01:46:44.418503,2026-11-29 01:47:11.435630,3535,SUCCESS,Silver load
+10,CA8F3987-5004-4889-B1B3-27BF766BB4C2,bronze.lsahr_hotel_reviews,silver.lsahr_hotel_reviews,2026-11-29 01:46:44.418503,2026-11-29 01:47:11.443170,18194,SUCCESS,Silver load
+11,CA8F3987-5004-4889-B1B3-27BF766BB4C2,bronze.booking_hotel_reviews,silver.booking_hotel_reviews,2026-11-29 01:46:44.418503,2026-11-29 01:47:11.444170,2372,SUCCESS,Silver load
+12,CA8F3987-5004-4889-B1B3-27BF766BB4C2,bronze.hotel_listings,silver.hotel_listings,2026-11-29 01:46:44.418503,2026-11-29 01:47:11.445170,974,SUCCESS,Silver load
+13,6389C4CD-2C23-4C7C-A281-E9A2BCB9B7BF,Landmark_Images_Folder,bronze.landmark_images -> silver.landmark_images,2026-11-29 02:14:06.548566,2026-11-29 02:14:06.698698,399,SUCCESS,Images metadata loaded
+1005,4FC6472B-E5D1-491F-96CA-A18DCA88E5B5,Landmark_Images_Folder,bronze.landmark_images -> silver.landmark_images,2026-12-08 22:49:16.377006,2026-12-08 22:49:16.506404,399,SUCCESS,Images metadata loaded

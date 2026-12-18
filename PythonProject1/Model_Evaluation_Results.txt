@@ -1,0 +1,12 @@
+Model: TF-IDF (1,2 n-grams) + LogisticRegression (Balanced)
+Test Accuracy: 78.44%
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+Negative_or_Neutral       0.57      0.70      0.63      1252
+           Positive       0.88      0.81      0.85      3531
+
+           accuracy                           0.78      4783
+          macro avg       0.73      0.76      0.74      4783
+       weighted avg       0.80      0.78      0.79      4783
